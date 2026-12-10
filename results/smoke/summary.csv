@@ -1,0 +1,3 @@
+level,n_req,errors,wall_s,throughput_tok_s,req_per_s,ttft_p50_s,ttft_p99_s,lat_p50_s,lat_p99_s,tpot_mean_ms,vram_peak_mib,vram_samples
+1,4,0,3.2,81.2,1.25,0.0597,0.0685,0.8221,0.8362,11.59,19473,15
+2,4,0,1.96,132.5,2.038,0.0668,0.074,1.0327,1.0332,14.27,19473,15

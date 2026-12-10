@@ -1,0 +1,5 @@
+# 压测客户端依赖（在 WSL2 的 Python 环境中安装）
+# 服务端 vLLM 0.33.0 / torch 2.14.0+cu130 / triton 3.8.0 需在 WSL2 内单独安装，
+# 不从本文件安装，避免 Pip 误拉 CPU 版 torch / 破坏 CUDA 环境。
+httpx>=0.27,<1
+matplotlib>=3.8,<4

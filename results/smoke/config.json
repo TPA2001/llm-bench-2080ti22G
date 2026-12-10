@@ -1,0 +1,12 @@
+{
+  "model": "Qwen/Qwen3-8B-AWQ",
+  "levels": [
+    1,
+    2
+  ],
+  "requests_per_level": 4,
+  "max_tokens": 64,
+  "ignore_eos": true,
+  "distribution": "60% short / 25% medium / 15% long",
+  "timestamp": "2026-11-10 14:45:46"
+}

@@ -1,0 +1,26 @@
+{
+  "model": "Qwen/Qwen3-8B-AWQ",
+  "concurrency": 16,
+  "shared_prefix_chars": 1740,
+  "max_tokens": 64,
+  "configs": [
+    {
+      "tag": "E7_prefix_on",
+      "prefix_caching": true,
+      "ttft_p50_ms": 404,
+      "ttft_p99_ms": 405,
+      "wall_s": 0.88,
+      "throughput_tok_s": 217
+    },
+    {
+      "tag": "E7_prefix_off",
+      "prefix_caching": false,
+      "ttft_p50_ms": 4910,
+      "ttft_p99_ms": 7430,
+      "wall_s": 7.81,
+      "throughput_tok_s": 23.9
+    }
+  ],
+  "conclusion": "共享前缀场景下 prefix caching 使 TTFT 降低约 12 倍，总耗时降低约 8.9 倍",
+  "note": "数据整理自 2026-11-11 实验输出，与压测报告-P1R.md 第 6 节一致"
+}
